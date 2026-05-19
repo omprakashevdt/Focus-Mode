@@ -1,0 +1,173 @@
+{
+  "project_name": "FocusFlow",
+  "app_type": "hybrid_fullstack",
+  "theme_archetype": "Archetype 1 (Organic & Earthy) with structural grayscale",
+  "supported_modes": ["light", "dark"],
+  "colors": {
+    "light": {
+      "background": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "primary": "#00674F",
+      "primary_light": "#50C878",
+      "secondary": "#E8F5E9",
+      "text_primary": "#0A0A0A",
+      "text_secondary": "#52525B",
+      "border": "#E4E4E7",
+      "error": "#EF4444",
+      "success": "#10B981"
+    },
+    "dark": {
+      "background": "#09090B",
+      "surface": "#18181B",
+      "primary": "#50C878",
+      "primary_dark": "#00674F",
+      "secondary": "#064E3B",
+      "text_primary": "#FAFAFA",
+      "text_secondary": "#A1A1AA",
+      "border": "#27272A",
+      "error": "#F87171",
+      "success": "#34D399"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Manrope",
+      "body": "DM Sans",
+      "mono": "JetBrains Mono"
+    },
+    "sizes": {
+      "h1": "text-4xl sm:text-5xl",
+      "h2": "text-2xl sm:text-3xl",
+      "h3": "text-xl sm:text-2xl",
+      "h4": "text-lg",
+      "body": "text-base",
+      "small": "text-sm",
+      "tiny": "text-xs"
+    },
+    "rules": {
+      "headings": "Tight letter spacing (tracking-tight), never center by default.",
+      "overline": "Uppercase, tiny, wide spacing (tracking-[0.2em])."
+    }
+  },
+  "spacing_and_layout": {
+    "grid_system": "Bento Grid protocol for web dashboards (grid-cols-1 md:grid-cols-3 lg:grid-cols-4). Mobile-first stacking.",
+    "spacing_scale": "Tailwind standard (4, 8, 12, 16, 24, 32). Generous padding (p-6 or p-8) for cards.",
+    "containers": "Cards should have 1px solid border in dark mode with no shadow. Light mode gets subtle ambient shadow (shadow-sm) and border.",
+    "border_radius": "rounded-2xl for main cards, rounded-full for pills/buttons."
+  },
+  "navigation": {
+    "mobile": "Bottom Tab Navigation (Dashboard, Planner, Todo, Notes, Settings).",
+    "web": "Left Sidebar (fixed, w-64, with active state highlighting)."
+  },
+  "components": {
+    "buttons": "Pill-shaped (rounded-full), primary color for main CTA, secondary (soft green bg) for secondary actions.",
+    "cards": "Flat background, subtle border. Do not overuse cards; try to group items organically where possible.",
+    "progress_rings": "Thick stroke (8-12px), rounded caps, emerald green fill, muted gray track.",
+    "inputs": "Shadcn-style inputs (but adapted for React Native). 1px border, focus state ring.",
+    "file_extension": ".js"
+  },
+  "screens": {
+    "Dashboard": {
+      "layout": "Bento grid on web, stacked list on mobile.",
+      "elements": [
+        "Today's Date (H2, Manrope)",
+        "Current Streak badge (flame/leaf icon)",
+        "Task Progress bar",
+        "Pomodoros Completed & Focus Time (metric cards)",
+        "Focus Mode Status toggle",
+        "Quick Action FABs or Grid (Add Task, Start Pomodoro, etc.)",
+        "Recent Tasks & Notes list"
+      ]
+    },
+    "Alarm": {
+      "layout": "List view.",
+      "elements": [
+        "Large time display for each list item",
+        "Toggle switch for active/inactive",
+        "FAB to add new alarm",
+        "Edit modal/bottom sheet"
+      ]
+    },
+    "Stopwatch": {
+      "layout": "Centered digits.",
+      "elements": [
+        "Massive Monospaced digits (text-6xl+)",
+        "Lap list below with split times",
+        "Primary Play/Pause button, Secondary Lap/Reset button"
+      ]
+    },
+    "Pomodoro": {
+      "layout": "Centered circular progress.",
+      "elements": [
+        "Large SVG/Reanimated circular progress ring",
+        "Countdown timer in center",
+        "Rounds indicator dots below",
+        "Custom duration selector"
+      ]
+    },
+    "Focus_Mode": {
+      "layout": "Full screen immersive lock.",
+      "elements": [
+        "Dark emerald abstract background",
+        "Minimalist digital clock",
+        "Emergency exit slider (swipe to exit)",
+        "Do Not Disturb prompt"
+      ]
+    },
+    "Daily_Planner": {
+      "layout": "Timeline or vertically stacked list.",
+      "elements": [
+        "Hourly timeline blocks",
+        "Draggable tasks (if on web) or simple priority ordering",
+        "Task timer integration inline"
+      ]
+    },
+    "Todo": {
+      "layout": "Categorized lists.",
+      "elements": [
+        "Category tabs (Work, Personal, etc.)",
+        "Checkable task rows with strike-through animation",
+        "Priority tags (High, Med, Low)"
+      ]
+    },
+    "Notes": {
+      "layout": "Masonry grid (web) or 2-column grid (mobile).",
+      "elements": [
+        "Search bar",
+        "Pinned notes section",
+        "Card-based notes preview with tags"
+      ]
+    },
+    "Analytics": {
+      "layout": "Scrollable dashboard.",
+      "elements": [
+        "Bar chart for daily focus time",
+        "Pie chart for task categories",
+        "Line chart for productivity streak over month"
+      ]
+    },
+    "Settings": {
+      "layout": "Grouped list.",
+      "elements": [
+        "Theme toggle (System/Light/Dark)",
+        "Notification sound toggle",
+        "Local DB export/clear data",
+        "Pomodoro default settings"
+      ]
+    }
+  },
+  "media": {
+    "focus_mode_bg": "https://static.prod-images.emergentagent.com/jobs/76470e37-03c3-4bac-99fb-1d9a589b192c/images/1e83e59f4647c62d8ad5ead48d0fdb925415f19141ff9c1cace48da8305fa06d.png",
+    "empty_state_illustration": "https://static.prod-images.emergentagent.com/jobs/76470e37-03c3-4bac-99fb-1d9a589b192c/images/2202c1a2e00159bdb1d1363835df4c5c9c336257889fbaaca93fba5ddc83fe5d.png"
+  },
+  "technical_instructions_to_main_agent": [
+    "Use standard React Native components + Nativewind (Tailwind for RN) to achieve styling.",
+    "For charts, use react-native-gifted-charts or victory-native.",
+    "For circular progress, use react-native-svg and react-native-reanimated.",
+    "Use Expo Router for navigation (Tabs + Stack).",
+    "On Web, use Tailwind responsive classes (md:flex, hidden, etc.) to show Sidebar instead of Bottom Tabs.",
+    "Ensure all interactive elements have a data-testid attribute in kebab-case (e.g., data-testid='start-pomodoro-button').",
+    "Data storage must be local-first using expo-sqlite.",
+    "All file extensions should be .js (not .tsx) as requested."
+  ]
+}
