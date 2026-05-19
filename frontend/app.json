@@ -31,7 +31,13 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#000"
+          "backgroundColor": "#00674F"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#00674F"
         }
       ]
     ],
